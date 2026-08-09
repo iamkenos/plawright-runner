@@ -1,0 +1,19 @@
+{
+  "name": "playwright-runner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:report": "allure generate --single-file .results/allure/ -c -o .results/allure/html/"
+  },
+  "keywords": [],
+  "author": "iamkenos <alexis.matunog@gmail.com>",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0",
+    "allure-commandline": "^2.43.0",
+    "allure-playwright": "^3.10.2"
+  }
+}

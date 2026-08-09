@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "~/fixtures/*": ["./test/fixtures/*"],
+      "~/pages/*": ["./test/pages/*"],
+      "~/plugins/*": ["./test/plugins/*"]
+    },
+    "types": ["node", "playwright/test"]
+  }
+}
